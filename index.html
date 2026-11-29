@@ -155,7 +155,7 @@
       <img src="static/images/fig_readident.webp" width="1400" height="674" loading="lazy"
            alt="Left: histograms of the rotation read per window: clean around 0 degrees, uncorrected readings around 31.6 degrees, ours around 44.6 degrees for a 45 degree frame. Right: frame estimate over 40 episodes converging to 44.5 degrees with correction, biased and unstable without.">
       <figcaption>
-        Readings are pulled towards the intent until the loop corrects it (Fast-WAM-IDM, 45&deg; yaw). (a) The rotation
+        Readings are pulled towards the intent until the loop corrects the commands (Fast-WAM-IDM, 45&deg; yaw). (a) The rotation
         read per 32-step window; uncorrected: the frozen policy, whose readings of the turned motion are pulled towards
         the intent. (b) The frame estimate after every reading over a 40-episode deployment: with correction it
         converges to the truth; on the uncorrected readings the same estimator stays biased and unstable.
